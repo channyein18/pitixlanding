@@ -343,7 +343,7 @@ function Footer() {
         <SocialLinks />
       </div>
       <div className="sub-footer">
-        <p>© 2025 Piti Cafe. All rights reserved.</p>
+        <p>© 2025 Piti. All rights reserved.</p>
         <nav aria-label="Legal">
           <a href="#home">Terms of Service</a>
           <a href="#home">Privacy Policy</a>
